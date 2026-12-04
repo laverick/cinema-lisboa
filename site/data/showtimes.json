@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T05:55:19.040897Z",
+  "last_updated": "2026-12-04T14:44:31.607643Z",
   "scrape_date": "2026-12-04",
   "movies": [
     {
@@ -2100,6 +2100,51 @@
                   "dubbed": true,
                   "tech_format": null,
                   "inferred_vo": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32900,
+      "title": "Barry Lyndon",
+      "original_title": "Barry Lyndon",
+      "url": "/filme/barry-lyndon-32900",
+      "genre": null,
+      "duration_min": 184,
+      "age_rating": null,
+      "director": null,
+      "year": 1975,
+      "original_language": "English",
+      "original_languages": [
+        "English",
+        "German",
+        "French"
+      ],
+      "ratings": {
+        "imdb": "8.1",
+        "rt_critic": null,
+        "metacritic": "89",
+        "imdb_id": "tt0072684"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BNmM2MGQ5Y2UtYzA3ZC00ZDJlLTkwNDYtMjBmZGExZDJiN2RlXkEyXkFqcGc@._V1_QL75_UX380_CR0,8,380,562_.jpg",
+      "plot_en": "An Irish rogue wins the heart of a rich widow and assumes her dead husband's aristocratic position in 18th-century England.",
+      "plot_pt": "Do mestre Stanley Kubrick, uma adapta&#231;&#227;o do romance de Thackeray, cuja ac&#231;&#227;o decorre no s&#233;culo XVIII.  A hist&#243;ria de um aventureiro oportunista que procura a ascens&#227;o social a qualquer custo, pelo sexo, pela guerra e pelo jogo.",
+      "showtimes": [
+        {
+          "cinema_id": 17541,
+          "sessions": [
+            {
+              "date": "2026-12-04",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "21h00",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
                 }
               ]
             }
@@ -4283,7 +4328,7 @@
               "day_label": "DOMINGO",
               "times": [
                 {
-                  "time": "17h20",
+                  "time": "16h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -4295,7 +4340,7 @@
               "day_label": "SEGUNDA",
               "times": [
                 {
-                  "time": "17h20",
+                  "time": "16h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -4307,7 +4352,7 @@
               "day_label": "TERÇA",
               "times": [
                 {
-                  "time": "17h20",
+                  "time": "16h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -4319,7 +4364,7 @@
               "day_label": "QUARTA",
               "times": [
                 {
-                  "time": "17h20",
+                  "time": "16h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -4331,7 +4376,7 @@
               "day_label": "Hoje",
               "times": [
                 {
-                  "time": "17h20",
+                  "time": "16h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -4343,7 +4388,7 @@
               "day_label": "Amanhã",
               "times": [
                 {
-                  "time": "17h20",
+                  "time": "16h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -4850,6 +4895,85 @@
               "times": [
                 {
                   "time": "21h30",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 416301,
+      "title": "Curtas Metragens Prémio Mário Ruivo - Gerações Oceãnicas - O Oceano e as Profissões do Mar",
+      "original_title": "Curtas Metragens Prémio Mário Ruivo - Gerações Oceãnicas - O Oceano e as Profissões do Mar",
+      "url": "/filme/curtas-metragens-premio-mario-ruivo---geracoes-oceanicas---o-oceano-e-as-profissoes-do-mar-416301",
+      "genre": null,
+      "duration_min": 90,
+      "age_rating": "M/6",
+      "director": null,
+      "year": 2026,
+      "original_language": null,
+      "original_languages": [],
+      "ratings": null,
+      "poster_url": "",
+      "plot_en": null,
+      "plot_pt": null,
+      "showtimes": [
+        {
+          "cinema_id": 17536,
+          "sessions": [
+            {
+              "date": "2026-12-04",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "16h00",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 416302,
+      "title": "Diário de uma Médica",
+      "original_title": "Joi No Kiroku",
+      "url": "/filme/diario-de-uma-medica-416302",
+      "genre": null,
+      "duration_min": 95,
+      "age_rating": "M/12",
+      "director": null,
+      "year": 1941,
+      "original_language": "Japanese",
+      "original_languages": [
+        "Japanese"
+      ],
+      "ratings": {
+        "imdb": "6.3",
+        "rt_critic": null,
+        "metacritic": null,
+        "imdb_id": "tt5124454"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BMjg4Y2Q0NzgtYTIzNy00NTk4LThiZmEtMDEyMDNkMWQwNjZhXkEyXkFqcGc@._V1_SX300.jpg",
+      "plot_en": null,
+      "plot_pt": "H&#225; &#225;rvores em &quot;Joi no Kiroku&quot;, filme &#8220;antimilitarista&#8221; ambientado numa remota aldeia rural at&#233; onde viaja um grupo de mulheres estudantes de medicina de T&#243;quio: numa cl&#237;nica p&#250;blica improvisada, o confronto com a realidade de abandono, car&#234;ncia, doen&#231;a, falta de cuidados de sa&#250;de da popula&#231;&#227;o, choca simultaneamente com o preconceito e a supersti&#231;&#227;o ancestrais.",
+      "showtimes": [
+        {
+          "cinema_id": 17536,
+          "sessions": [
+            {
+              "date": "2026-12-04",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "19h00",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -11437,13 +11561,13 @@
               "day_label": "DOMINGO",
               "times": [
                 {
-                  "time": "12h20",
+                  "time": "11h10",
                   "dubbed": true,
                   "tech_format": null,
                   "inferred_vo": false
                 },
                 {
-                  "time": "14h50",
+                  "time": "13h45",
                   "dubbed": true,
                   "tech_format": null,
                   "inferred_vo": false
@@ -11461,13 +11585,13 @@
                   "inferred_vo": false
                 },
                 {
-                  "time": "12h20",
+                  "time": "11h10",
                   "dubbed": true,
                   "tech_format": null,
                   "inferred_vo": false
                 },
                 {
-                  "time": "14h50",
+                  "time": "13h45",
                   "dubbed": true,
                   "tech_format": null,
                   "inferred_vo": false
@@ -11485,16 +11609,52 @@
                   "inferred_vo": false
                 },
                 {
-                  "time": "12h20",
+                  "time": "11h10",
                   "dubbed": true,
                   "tech_format": null,
                   "inferred_vo": false
                 },
                 {
-                  "time": "14h50",
+                  "time": "13h45",
                   "dubbed": true,
                   "tech_format": null,
                   "inferred_vo": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30695,
+      "title": "O Último Metro",
+      "original_title": "Le Dernier Metro",
+      "url": "/filme/o-ultimo-metro-30695",
+      "genre": null,
+      "duration_min": 130,
+      "age_rating": "M/12",
+      "director": null,
+      "year": 1980,
+      "original_language": null,
+      "original_languages": [],
+      "ratings": null,
+      "poster_url": "",
+      "plot_en": null,
+      "plot_pt": "Em 1942, o Teatro Montmartre &#233; dirigido pelo encenador Lucas Steiner (Heinz Bennent), um judeu alem&#227;o exilado em Paris.  Steiner &#233; casado com Marion (Catherine Deneuve), uma bel&#237;ssima actriz francesa e, quando os alem&#227;es invadem a cidade, esta decide escond&#234;-lo na cave do teatro.",
+      "showtimes": [
+        {
+          "cinema_id": 17541,
+          "sessions": [
+            {
+              "date": "2026-12-04",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "13h00",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
                 }
               ]
             }
@@ -14673,6 +14833,42 @@
               "times": [
                 {
                   "time": "17h05",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 416304,
+      "title": "Raparigas Japonesas no Porto",
+      "original_title": "Minato no Nihon Musume",
+      "url": "/filme/raparigas-japoensas-no-porto-416304",
+      "genre": null,
+      "duration_min": 78,
+      "age_rating": "M/12",
+      "director": null,
+      "year": 1933,
+      "original_language": null,
+      "original_languages": [],
+      "ratings": null,
+      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/825012?tp=KM",
+      "plot_en": null,
+      "plot_pt": "A cidade portu&#225;ria cosmopolita de Yokohama &#233; o ambiente principal deste t&#237;tulo cimeiro da filmografia muda de Shimizu.  Marcada pela dicotomia da tradi&#231;&#227;o e da ocidentaliza&#231;&#227;o, a narrativa acompanha os anos de juventude de duas amigas, colegas de uma escola cat&#243;lica, que se apaixonam, ambas, por um jovem motociclista leviano, o que dita caminhos separados na sequ&#234;ncia de um crime que envolve uma terceira rapariga; as protagonistas reencontram-se fugazmente em adultas para um desfecho de sacrif&#237;cio e reden&#231;&#227;o.",
+      "showtimes": [
+        {
+          "cinema_id": 17536,
+          "sessions": [
+            {
+              "date": "2026-12-04",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "21h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -19602,6 +19798,139 @@
                 },
                 {
                   "time": "23h15",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 416294,
+      "title": "Soundtrack to a Coup d'Etat",
+      "original_title": "Soundtrack to a Coup d'Etat",
+      "url": "/filme/soundtrack-to-a-coup-detat-416294",
+      "genre": null,
+      "duration_min": 150,
+      "age_rating": null,
+      "director": null,
+      "year": 2024,
+      "original_language": "Dutch",
+      "original_languages": [
+        "Dutch",
+        "English",
+        "Russian",
+        "French",
+        "Arabic"
+      ],
+      "ratings": {
+        "imdb": "7.8",
+        "rt_critic": null,
+        "metacritic": "91",
+        "imdb_id": "tt14452174"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BOWIzNmIxYTUtMTdiMi00Zjk2LWJlYjktMzA5ZTA3YTExY2VkXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "plot_en": "Jazz and decolonization are entwined in this historical rollercoaster that rewrites the Cold War episode that led musicians Abbey Lincoln and Max Roach to crash the UN Security Council in protest against the murder of Patrice Lumu...",
+      "plot_pt": null,
+      "showtimes": [
+        {
+          "cinema_id": 17714,
+          "sessions": [
+            {
+              "date": "2026-12-04",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "20h00",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 416300,
+      "title": "A Chorus Line: O Filme",
+      "original_title": "A Chorus Line",
+      "url": "/filme/a-chorus-line-o-filme-416300",
+      "genre": null,
+      "duration_min": 118,
+      "age_rating": "M/6",
+      "director": null,
+      "year": 1985,
+      "original_language": "English",
+      "original_languages": [
+        "English"
+      ],
+      "ratings": {
+        "imdb": "6.2",
+        "rt_critic": null,
+        "metacritic": "46",
+        "imdb_id": "tt0088915"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BNmU2NDIxZjktYmQzYS00MGEzLWE3NzktYjVmZjc4M2JkNGIwXkEyXkFqcGc@._V1_QL75_UX380_CR0,10,380,562_.jpg",
+      "plot_en": "Hopefuls try out before a demanding director for a part in a new musical.",
+      "plot_pt": "Adapta&#231;&#227;o cinematogr&#225;fica do famoso musical da Broadway estreado dez anos antes (e vencedor de nove pr&#233;mios Tony e do Pulitzer de Teatro em 1976), &quot;A Chorus Line&quot; retrata o longo processo de audi&#231;&#227;o conduzido por um core&#243;grafo (interpretado por Michael Douglas) para selecionar oito bailarinos para um novo espet&#225;culo.",
+      "showtimes": [
+        {
+          "cinema_id": 17536,
+          "sessions": [
+            {
+              "date": "2026-12-04",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "15h30",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 416303,
+      "title": "Song o' My Heart",
+      "original_title": "Song o' My Heart",
+      "url": "/filme/song-o-my-heart-416303",
+      "genre": null,
+      "duration_min": 85,
+      "age_rating": "M/12",
+      "director": null,
+      "year": 1930,
+      "original_language": "English",
+      "original_languages": [
+        "English"
+      ],
+      "ratings": {
+        "imdb": "5.2",
+        "rt_critic": null,
+        "metacritic": null,
+        "imdb_id": "tt0021401"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BMDViYWExMjQtMWRkNy00MmM1LWEyZDgtZmVlNjIxODRmZTZkXkEyXkFqcGdeQXVyNDY3MzU2MDM@._V1_SX300.jpg",
+      "plot_en": "Broken hearts in Ireland. Sean is a great tenor, in semi-retirement, living in a village close to Mary, the woman he's always loved. Mary's aunt convinced her to marry a man for his money; he's has recently deserted her, leaving h...",
+      "plot_pt": "Feito logo a seguir a &quot;They Had to See Paris&quot;, &quot;Song o' My Heart&quot; foi uma grande aposta da Fox.  &#192; novidade do som, explorada atrav&#233;s da m&#250;sica (&#233; uma &#8220;com&#233;dia musical&#8221;, protagonizada por um cantor de &#243;pera, John McCormack, &#224; &#233;poca muito popular), ensaiava-se outra novidade, um formato de &#233;cran largo, precursor do Cinemascope - o muito mais conhecido &quot;The Big Trail&quot;, de Raoul Walsh, foi a segunda e &#250;ltima utiliza&#231;&#227;o do formato, que &#8220;caiu&#8221; porque os propriet&#225;rios das salas de cinema, que tinham acabado de gastar fortunas a reequip&#225;-las para o som, se recusaram &#224;s despesas exigidas pela adapta&#231;&#227;o ao ecr&#227; largo.",
+      "showtimes": [
+        {
+          "cinema_id": 17536,
+          "sessions": [
+            {
+              "date": "2026-12-04",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "19h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
