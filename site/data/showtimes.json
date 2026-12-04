@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T14:44:31.607643Z",
+  "last_updated": "2026-12-04T22:30:01.289965Z",
   "scrape_date": "2026-12-04",
   "movies": [
     {
@@ -4858,7 +4858,7 @@
               "day_label": "SEGUNDA",
               "times": [
                 {
-                  "time": "21h30",
+                  "time": "22h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -4882,7 +4882,7 @@
               "day_label": "QUARTA",
               "times": [
                 {
-                  "time": "21h30",
+                  "time": "22h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -10431,11 +10431,18 @@
       "age_rating": "M/16",
       "director": null,
       "year": 2026,
-      "original_language": null,
-      "original_languages": [],
-      "ratings": null,
-      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/824972?tp=KM",
-      "plot_en": null,
+      "original_language": "English",
+      "original_languages": [
+        "English"
+      ],
+      "ratings": {
+        "imdb": "6.2",
+        "rt_critic": null,
+        "metacritic": "48",
+        "imdb_id": "tt32432428"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+      "plot_en": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen overrunning the town's mall.",
       "plot_pt": "Depois de enfrentar um grupo de perigosos assaltantes na noite de consoada, Nicolau, o Pai Natal justiceiro, v&#234;-se novamente envolvido em sarilhos.  Quando um grupo de criminosos decide semear o caos num centro comercial, ele decide intervir.  Se os seus excessos anteriores acabaram por lhe valer a perda dos poderes, h&#225;, felizmente, um trunfo na manga capaz de dar a volta &#224; situa&#231;&#227;o: a M&#227;e Natal, a sua dedicada esposa e a &#250;nica pessoa capaz de ser ainda mais tem&#237;vel do que ele.",
       "showtimes": [
         {
@@ -17673,6 +17680,23 @@
                 },
                 {
                   "time": "21h30",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cinema_id": 17714,
+          "sessions": [
+            {
+              "date": "2026-11-29",
+              "day_label": "DOMINGO",
+              "times": [
+                {
+                  "time": "11h00",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
