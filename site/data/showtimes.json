@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T14:17:44.265393Z",
+  "last_updated": "2026-12-05T22:18:08.597630Z",
   "scrape_date": "2026-12-05",
   "movies": [
     {
@@ -8939,6 +8939,42 @@
               "times": [
                 {
                   "time": "13h15",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 416004,
+      "title": "Memórias do Cárcere",
+      "original_title": "Memórias do Cárcere",
+      "url": "/filme/memorias-carcere-416004",
+      "genre": null,
+      "duration_min": 167,
+      "age_rating": "M/12",
+      "director": null,
+      "year": 2026,
+      "original_language": null,
+      "original_languages": [],
+      "ratings": null,
+      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/824090?tp=KM",
+      "plot_en": null,
+      "plot_pt": "Um dos mais importantes escritores do Romantismo portugu&#234;s, Camilo Castelo Branco (1825-1890) teve uma vida marcada por rela&#231;&#245;es inst&#225;veis e dificuldades financeiras, algo que se reflecte na sua escrita.  Nos seus romances, estas experi&#234;ncias v&#227;o-se revelando em hist&#243;rias de amores imposs&#237;veis, honra familiar e condena&#231;&#227;o social.",
+      "showtimes": [
+        {
+          "cinema_id": 17541,
+          "sessions": [
+            {
+              "date": "2026-11-29",
+              "day_label": "Amanhã",
+              "times": [
+                {
+                  "time": "14h15",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
