@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T03:55:59.584465Z",
+  "last_updated": "2026-12-06T13:22:46.671261Z",
   "scrape_date": "2026-12-06",
   "movies": [
     {
@@ -18,7 +18,7 @@
       ],
       "ratings": {
         "imdb": "7.0",
-        "rt_critic": null,
+        "rt_critic": "86%",
         "metacritic": "86",
         "imdb_id": "tt35511966"
       },
@@ -2706,7 +2706,7 @@
       ],
       "ratings": {
         "imdb": "7.4",
-        "rt_critic": null,
+        "rt_critic": "77%",
         "metacritic": "58",
         "imdb_id": "tt34890576"
       },
@@ -4209,7 +4209,7 @@
       ],
       "ratings": {
         "imdb": "6.8",
-        "rt_critic": null,
+        "rt_critic": "80%",
         "metacritic": "67",
         "imdb_id": "tt0114924"
       },
@@ -5307,7 +5307,7 @@
       ],
       "ratings": {
         "imdb": "7.3",
-        "rt_critic": null,
+        "rt_critic": "93%",
         "metacritic": "90",
         "imdb_id": "tt37304295"
       },
@@ -5590,6 +5590,50 @@
               "times": [
                 {
                   "time": "22h00",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 95281,
+      "title": "Fausto",
+      "original_title": "Faust",
+      "url": "/filme/fausto-95281",
+      "genre": null,
+      "duration_min": 118,
+      "age_rating": "M/12",
+      "director": null,
+      "year": 1926,
+      "original_language": "German",
+      "original_languages": [
+        "German",
+        "English"
+      ],
+      "ratings": {
+        "imdb": "8.1",
+        "rt_critic": "91%",
+        "metacritic": null,
+        "imdb_id": "tt0016847"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BNDRjZDMwMGItOGY1MS00YmExLWI3N2ItNjk5MTA2N2QxMTI0XkEyXkFqcGc@._V1_SX300.jpg",
+      "plot_en": "The demon Mephisto wagers with God that he can corrupt a mortal man's soul.",
+      "plot_pt": "O mito de Fausto adaptado da obra de Goethe.  &quot;Faust&quot; &#233; o apogeu do expressionismo alem&#227;o num magistral combate entre a luz e as trevas, o anjo do bem e do mal.  Jannings &#233; um inesquec&#237;vel Mefist&#243;feles e o filme de Murnau a quintess&#234;ncia do cinema fant&#225;stico.",
+      "showtimes": [
+        {
+          "cinema_id": 17541,
+          "sessions": [
+            {
+              "date": "2026-12-06",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "10h00",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -7222,6 +7266,42 @@
       ]
     },
     {
+      "id": 212546,
+      "title": "Monsieur Klein",
+      "original_title": "Monsieur Klein",
+      "url": "/filme/monsieur-klein-212546",
+      "genre": null,
+      "duration_min": 122,
+      "age_rating": null,
+      "director": null,
+      "year": 1976,
+      "original_language": null,
+      "original_languages": [],
+      "ratings": null,
+      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/763887?tp=KM",
+      "plot_en": null,
+      "plot_pt": "Uma das obras maiores de Losey e uma das mais importantes interpreta&#231;&#245;es de Delon no papel de Klein, um negociante de arte que se aproveita da Ocupa&#231;&#227;o, comprando ao desbarato pe&#231;as preciosas de judeus em fuga, at&#233; ao momento em que a sua pr&#243;pria identidade &#233; posta em causa e, contra vontade, ele se transforma noutro homem.",
+      "showtimes": [
+        {
+          "cinema_id": 17541,
+          "sessions": [
+            {
+              "date": "2026-12-06",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "12h00",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 416196,
       "title": "Noite Violenta 2",
       "original_title": "Violent Night 2",
@@ -7237,7 +7317,7 @@
       ],
       "ratings": {
         "imdb": "6.2",
-        "rt_critic": null,
+        "rt_critic": "43%",
         "metacritic": "48",
         "imdb_id": "tt32432428"
       },
@@ -7619,7 +7699,7 @@
       ],
       "ratings": {
         "imdb": "7.5",
-        "rt_critic": null,
+        "rt_critic": "65%",
         "metacritic": "55",
         "imdb_id": "tt0314331"
       },
@@ -7664,7 +7744,7 @@
       ],
       "ratings": {
         "imdb": "8.1",
-        "rt_critic": null,
+        "rt_critic": "84%",
         "metacritic": "79",
         "imdb_id": "tt0097165"
       },
@@ -7779,7 +7859,7 @@
       ],
       "ratings": {
         "imdb": "6.7",
-        "rt_critic": null,
+        "rt_critic": "50%",
         "metacritic": "47",
         "imdb_id": "tt2321555"
       },
@@ -8083,7 +8163,7 @@
       ],
       "ratings": {
         "imdb": "6.8",
-        "rt_critic": null,
+        "rt_critic": "95%",
         "metacritic": "79",
         "imdb_id": "tt34966562"
       },
@@ -10052,7 +10132,7 @@
       ],
       "ratings": {
         "imdb": "7.0",
-        "rt_critic": null,
+        "rt_critic": "87%",
         "metacritic": "68",
         "imdb_id": "tt34206385"
       },
@@ -10340,7 +10420,7 @@
       ],
       "ratings": {
         "imdb": "7.9",
-        "rt_critic": null,
+        "rt_critic": "89%",
         "metacritic": "84",
         "imdb_id": "tt0126029"
       },
@@ -10537,7 +10617,7 @@
       ],
       "ratings": {
         "imdb": "7.5",
-        "rt_critic": null,
+        "rt_critic": "93%",
         "metacritic": null,
         "imdb_id": "tt39382808"
       },
@@ -11672,7 +11752,7 @@
       ],
       "ratings": {
         "imdb": "7.9",
-        "rt_critic": null,
+        "rt_critic": "97%",
         "metacritic": "98",
         "imdb_id": "tt45368240"
       },
@@ -12183,7 +12263,7 @@
       ],
       "ratings": {
         "imdb": "8.1",
-        "rt_critic": null,
+        "rt_critic": "98%",
         "metacritic": "84",
         "imdb_id": "tt38058097"
       },
@@ -12318,7 +12398,7 @@
       ],
       "ratings": {
         "imdb": "7.6",
-        "rt_critic": null,
+        "rt_critic": "67%",
         "metacritic": "56",
         "imdb_id": "tt32558705"
       },
@@ -13674,6 +13754,85 @@
       ]
     },
     {
+      "id": 415969,
+      "title": "O Canto das Florestas",
+      "original_title": "Le Chant des Forêts",
+      "url": "/filme/canto-florestas-415969",
+      "genre": null,
+      "duration_min": 95,
+      "age_rating": null,
+      "director": null,
+      "year": 2025,
+      "original_language": null,
+      "original_languages": [],
+      "ratings": null,
+      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/824558?tp=KM",
+      "plot_en": null,
+      "plot_pt": null,
+      "showtimes": [
+        {
+          "cinema_id": 270072,
+          "sessions": [
+            {
+              "date": "2026-12-08",
+              "day_label": "TERÇA",
+              "times": [
+                {
+                  "time": "16h30",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25665,
+      "title": "Conta Comigo",
+      "original_title": "Stand By Me",
+      "url": "/filme/conta-comigo--25665",
+      "genre": null,
+      "duration_min": 104,
+      "age_rating": null,
+      "director": null,
+      "year": 1986,
+      "original_language": "English",
+      "original_languages": [
+        "English"
+      ],
+      "ratings": {
+        "imdb": "8.1",
+        "rt_critic": "89%",
+        "metacritic": "76",
+        "imdb_id": "tt0092005"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BNGJkNTUwM2MtZWE2MS00YjNkLWE3MjktNWQwZDQxMDIyZWVmXkEyXkFqcGc@._V1_QL75_UX380_CR0,18,380,562_.jpg",
+      "plot_en": "A writer recounts a childhood journey with his friends to view the body of a boy who went missing in the woods.",
+      "plot_pt": "Adaptado do conto &#34;The Body&#34; de Stephen King, &#34;Conta Comigo&#34; leva-nos at&#233; finais dos anos 50 para contar uma hist&#243;ria comovente e amarga tendo por cen&#225;rio de fundo as aventuras de quatro amigos adolescentes.  Gordie Lachance &#233; o narrador (na voz de Richard Dreyfuss), um escritor de sucesso que medita no passado devido &#224; recente e tr&#225;gica morte do seu amigo de inf&#226;ncia Chris Chambers (River Phoenix).",
+      "showtimes": [
+        {
+          "cinema_id": 22197,
+          "sessions": [
+            {
+              "date": "2026-12-06",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "16h00",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 416031,
       "title": "De Gaulle: Liberdade",
       "original_title": "De Gaulle - Liberté",
@@ -13891,6 +14050,42 @@
           ]
         }
       ]
+    },
+    {
+      "id": 416238,
+      "title": "Pólo Norte - A Descoberta do Natal",
+      "original_title": "Reisen mot nord",
+      "url": "/filme/polo-norte-descoberta-natal-416238",
+      "genre": null,
+      "duration_min": 85,
+      "age_rating": null,
+      "director": null,
+      "year": 2025,
+      "original_language": null,
+      "original_languages": [],
+      "ratings": null,
+      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/824919?tp=KM",
+      "plot_en": null,
+      "plot_pt": null,
+      "showtimes": [
+        {
+          "cinema_id": 285110,
+          "sessions": [
+            {
+              "date": "2026-12-06",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "10h30",
+                  "dubbed": true,
+                  "tech_format": null,
+                  "inferred_vo": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "cinemas": [
@@ -13965,13 +14160,13 @@
       "chain_url": "https://www.cinemas.nos.pt/"
     },
     {
-      "id": 17536,
-      "name": "Cinemateca Portuguesa",
-      "chain": "Independent",
+      "id": 22197,
+      "name": "Fórum Lisboa",
+      "chain": "Other",
       "region": "Lisboa",
       "location": "Lisboa",
-      "lat": 38.71,
-      "lng": -9.152,
+      "lat": null,
+      "lng": null,
       "chain_url": ""
     },
     {
