@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T03:25:28.463849Z",
+  "last_updated": "2026-12-07T15:08:48.732419Z",
   "scrape_date": "2026-12-07",
   "movies": [
     {
@@ -1776,35 +1776,6 @@
       "plot_pt": "Chile, 1973.  A poucos meses do golpe militar liderado pelo general Augusto Pinochet (1915-2006), que derrubou o governo de Salvador Allende (1908-1973), Lee e o imprevis&#237;vel Chris, dois experientes agentes da CIA, s&#227;o enviados para a Ilha de P&#225;scoa numa opera&#231;&#227;o destinada a desestabilizar o governo chileno.",
       "showtimes": [
         {
-          "cinema_id": 17714,
-          "sessions": [
-            {
-              "date": "2026-12-07",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "14h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
-              "date": "2026-12-09",
-              "day_label": "QUARTA",
-              "times": [
-                {
-                  "time": "21h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        },
-        {
           "cinema_id": 54418,
           "sessions": [
             {
@@ -2038,6 +2009,23 @@
               "times": [
                 {
                   "time": "18h20",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cinema_id": 17714,
+          "sessions": [
+            {
+              "date": "2026-12-09",
+              "day_label": "QUARTA",
+              "times": [
+                {
+                  "time": "14h00",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -4133,7 +4121,7 @@
               "day_label": "Hoje",
               "times": [
                 {
-                  "time": "14h00",
+                  "time": "21h15",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -4157,7 +4145,7 @@
               "day_label": "QUARTA",
               "times": [
                 {
-                  "time": "21h15",
+                  "time": "17h00",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -4311,6 +4299,49 @@
               "times": [
                 {
                   "time": "22h00",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 147270,
+      "title": "Fim de Estação",
+      "original_title": "Fim de Estação",
+      "url": "/filme/fim-de-estacao-147270",
+      "genre": null,
+      "duration_min": 90,
+      "age_rating": null,
+      "director": null,
+      "year": 1982,
+      "original_language": "Portuguese",
+      "original_languages": [
+        "Portuguese"
+      ],
+      "ratings": {
+        "imdb": "2.6",
+        "rt_critic": null,
+        "metacritic": null,
+        "imdb_id": "tt0083940"
+      },
+      "poster_url": "",
+      "plot_en": null,
+      "plot_pt": "A única experiência na realização de Jaime Silva, várias vezes assistente de Manoel de Oliveira.  Numa estância termal, durante os meses que precederam a eclosão da I Guerra Mundial, portugueses e estrangeiros vivem o ambiente decadente e angustiado duma época que chega ao fim e que iria desembocar fatalmente num devastador conflito.",
+      "showtimes": [
+        {
+          "cinema_id": 17536,
+          "sessions": [
+            {
+              "date": "2026-12-07",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "19h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -5386,13 +5417,13 @@
               "day_label": "Hoje",
               "times": [
                 {
-                  "time": "14h00",
+                  "time": "10h00",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
                 },
                 {
-                  "time": "10h00",
+                  "time": "19h00",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -5416,7 +5447,7 @@
               "day_label": "QUARTA",
               "times": [
                 {
-                  "time": "21h15",
+                  "time": "19h00",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -5813,6 +5844,52 @@
       ]
     },
     {
+      "id": 18290,
+      "title": "O Adeus às Armas",
+      "original_title": "A Farewell to Arms",
+      "url": "/filme/o-adeus-as-armas-18290",
+      "genre": null,
+      "duration_min": 90,
+      "age_rating": "M/12",
+      "director": null,
+      "year": 1932,
+      "original_language": "English",
+      "original_languages": [
+        "English",
+        "Italian",
+        "Latin",
+        "French"
+      ],
+      "ratings": {
+        "imdb": "6.4",
+        "rt_critic": "88%",
+        "metacritic": null,
+        "imdb_id": "tt0022879"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BMzM2ODc0NTY3OF5BMl5BanBnXkFtZTgwMjQwNzkzMjE@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "plot_en": "An American ambulance driver and an English nurse fall in love in Italy during World War I.",
+      "plot_pt": "Primeira adaptação ao cinema de uma obra de Hemingway, que conta com aquele que será chamado o actor &quot;hemingwayano&quot; por excelência, Gary Cooper.  Coop é Frederick Henry, um soldado americano integrado no exército italiano na primeira grande guerra, que deserta pelo amor de uma enfermeira, iniciando uma odisseia romântica que culminará numa tragédia e numa cena que demonstra o génio do realizador Frank Borzage.",
+      "showtimes": [
+        {
+          "cinema_id": 17536,
+          "sessions": [
+            {
+              "date": "2026-12-07",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "21h30",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 93585,
       "title": "O Amor Acontece",
       "original_title": "Love Actually",
@@ -5903,6 +5980,42 @@
       ]
     },
     {
+      "id": 272275,
+      "title": "O Fantasma da Liberdade",
+      "original_title": "Le Fantôme de la Liberté",
+      "url": "/filme/o-fantasma-da-liberdade-272275",
+      "genre": null,
+      "duration_min": 103,
+      "age_rating": "M/12",
+      "director": null,
+      "year": 1974,
+      "original_language": null,
+      "original_languages": [],
+      "ratings": null,
+      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/744446?tp=KM",
+      "plot_en": null,
+      "plot_pt": "Pen&#250;ltimo filme de Bu&#241;uel, &quot;Le Fant&#244;me de la Libert&#233;&quot; faz - t&#227;o admir&#225;vel quanto subtilmente - uma s&#237;ntese de toda a carreira deste cineasta &#250;nico e &#237;mpar.  Paradoxalmente foi, e provavelmente ainda &#233;, um dos filmes menos amados de Bu&#241;uel.",
+      "showtimes": [
+        {
+          "cinema_id": 17541,
+          "sessions": [
+            {
+              "date": "2026-12-07",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "12h00",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 416191,
       "title": "O Fantasma da Ópera",
       "original_title": "Le Fantôme de L'opéra",
@@ -5952,6 +6065,50 @@
               "times": [
                 {
                   "time": "13h55",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 416310,
+      "title": "O Filho do Patrão na Faculdade",
+      "original_title": "Daigaku no wakadanna",
+      "url": "/filme/o-filho-do-patrao-na-faculdade-416310",
+      "genre": null,
+      "duration_min": 85,
+      "age_rating": null,
+      "director": null,
+      "year": 1933,
+      "original_language": "None",
+      "original_languages": [
+        "None",
+        "Japanese"
+      ],
+      "ratings": {
+        "imdb": "6.7",
+        "rt_critic": null,
+        "metacritic": null,
+        "imdb_id": "tt0160169"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BZGYyZmY1OWItYmIwMi00MTA1LTk5NjgtYWU4NGFmMDVkZTU1XkEyXkFqcGc@._V1_SX300.jpg",
+      "plot_en": null,
+      "plot_pt": "O protagonista conhecido como Wakadanna (Jovem mestre) &#233; filho de um abastado fabricante de molho de soja e um rapaz muito popular entre as raparigas por ser uma estrela universit&#225;ria de r&#226;guebi.  A vida de bo&#233;mia e o papel de sedutor agradam-lhe mais do que a ideia do casamento a que resiste contrariando a press&#227;o familiar, porventura a custo da perten&#231;a &#224; sua equipa desportiva.",
+      "showtimes": [
+        {
+          "cinema_id": 17536,
+          "sessions": [
+            {
+              "date": "2026-12-07",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "19h00",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -8199,6 +8356,50 @@
       ]
     },
     {
+      "id": 416309,
+      "title": "They Had to See Paris",
+      "original_title": "They Had to See Paris",
+      "url": "/filme/they-had-to-see-paris-416309",
+      "genre": null,
+      "duration_min": 93,
+      "age_rating": "M/12",
+      "director": null,
+      "year": 1929,
+      "original_language": "English",
+      "original_languages": [
+        "English",
+        "French"
+      ],
+      "ratings": {
+        "imdb": "5.8",
+        "rt_critic": null,
+        "metacritic": null,
+        "imdb_id": "tt0020490"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BMjEwOTcyNzY4MV5BMl5BanBnXkFtZTgwMTk4ODQwMjE@._V1_SX300.jpg",
+      "plot_en": "Oklahoma mechanic Pike Peters finds himself part owner of an oil field. His wife Idy, hitherto content, decides that the family must go to Paris to get \"culture\" and meet \"the right kind of people.\" Pike and his grown son and daug...",
+      "plot_pt": "O primeiro filme sonoro de Frank Borzage, e simultaneamente o primeiro filme de Will Rogers na Fox, que o est&#250;dio tinha acabado de ir contratar &#224; Broadway e j&#225; era uma das figuras mais populares do espet&#225;culo americano em geral, um &#8220;fen&#243;meno s&#243;cio-cultural&#8221; para usar a express&#227;o de Herv&#233; Dumont na sua monografia sobre o realizador.",
+      "showtimes": [
+        {
+          "cinema_id": 17536,
+          "sessions": [
+            {
+              "date": "2026-12-07",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "15h30",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 415866,
       "title": "Verity",
       "original_title": "Verity",
@@ -8831,6 +9032,35 @@
       "plot_pt": "Maryam &#233; uma jovem iraniana que enfrenta a possibilidade de ser executada pela morte acidental de Nasser, o seu marido.  Segundo a lei iraniana, h&#225; uma forma de escapar &#224; execu&#231;&#227;o: conseguir o perd&#227;o da fam&#237;lia da v&#237;tima.",
       "showtimes": [
         {
+          "cinema_id": 17714,
+          "sessions": [
+            {
+              "date": "2026-12-07",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "17h00",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            },
+            {
+              "date": "2026-12-08",
+              "day_label": "Amanhã",
+              "times": [
+                {
+                  "time": "19h00",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        },
+        {
           "cinema_id": 221112,
           "sessions": [
             {
@@ -8881,35 +9111,6 @@
                 },
                 {
                   "time": "15h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "cinema_id": 17714,
-          "sessions": [
-            {
-              "date": "2026-12-07",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "17h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
-              "date": "2026-12-08",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "19h00",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -9313,49 +9514,6 @@
                 },
                 {
                   "time": "20h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 416278,
-      "title": "Club Kid",
-      "original_title": "Club Kid",
-      "url": "/filme/clube-kid-416278",
-      "genre": null,
-      "duration_min": 121,
-      "age_rating": null,
-      "director": null,
-      "year": 2026,
-      "original_language": "English",
-      "original_languages": [
-        "English"
-      ],
-      "ratings": {
-        "imdb": "8.1",
-        "rt_critic": "98%",
-        "metacritic": "84",
-        "imdb_id": "tt38058097"
-      },
-      "poster_url": "https://m.media-amazon.com/images/M/MV5BYWUxYjgzMjgtMzgzMC00ZTdlLWJkMjktYmY4YWFiNDg1MWJmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
-      "plot_en": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "plot_pt": null,
-      "showtimes": [
-        {
-          "cinema_id": 270072,
-          "sessions": [
-            {
-              "date": "2026-12-08",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "19h00",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -10414,6 +10572,49 @@
       ]
     },
     {
+      "id": 416278,
+      "title": "Club Kid",
+      "original_title": "Club Kid",
+      "url": "/filme/clube-kid-416278",
+      "genre": null,
+      "duration_min": 121,
+      "age_rating": null,
+      "director": null,
+      "year": 2026,
+      "original_language": "English",
+      "original_languages": [
+        "English"
+      ],
+      "ratings": {
+        "imdb": "8.1",
+        "rt_critic": "98%",
+        "metacritic": "84",
+        "imdb_id": "tt38058097"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BYWUxYjgzMjgtMzgzMC00ZTdlLWJkMjktYmY4YWFiNDg1MWJmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "plot_en": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "plot_pt": null,
+      "showtimes": [
+        {
+          "cinema_id": 270072,
+          "sessions": [
+            {
+              "date": "2026-12-08",
+              "day_label": "Amanhã",
+              "times": [
+                {
+                  "time": "19h00",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 415969,
       "title": "O Canto das Florestas",
       "original_title": "Le Chant des Forêts",
@@ -10439,6 +10640,49 @@
               "times": [
                 {
                   "time": "16h30",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 416212,
+      "title": "Minotauro",
+      "original_title": "Minotaur",
+      "url": "/filme/minotaur-416212",
+      "genre": null,
+      "duration_min": 135,
+      "age_rating": null,
+      "director": null,
+      "year": 2026,
+      "original_language": "Russian",
+      "original_languages": [
+        "Russian"
+      ],
+      "ratings": {
+        "imdb": "7.6",
+        "rt_critic": "96%",
+        "metacritic": "90",
+        "imdb_id": "tt37118301"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BZjEwOWY3YTAtYzVlYS00YTdlLWJkMGQtMjkwM2M3NTMxZTY1XkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+      "plot_en": "A high-powered executive's meticulously controlled existence unravels when professional crises, global chaos, and marital betrayal converge, pushing him toward a dangerous breaking point.",
+      "plot_pt": null,
+      "showtimes": [
+        {
+          "cinema_id": 17714,
+          "sessions": [
+            {
+              "date": "2026-12-08",
+              "day_label": "Amanhã",
+              "times": [
+                {
+                  "time": "21h00",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -10664,13 +10908,13 @@
       "chain_url": "https://www.cinemas.nos.pt/"
     },
     {
-      "id": 22197,
-      "name": "Fórum Lisboa",
-      "chain": "Other",
+      "id": 17536,
+      "name": "Cinemateca Portuguesa",
+      "chain": "Independent",
       "region": "Lisboa",
       "location": "Lisboa",
-      "lat": null,
-      "lng": null,
+      "lat": 38.71,
+      "lng": -9.152,
       "chain_url": ""
     },
     {
