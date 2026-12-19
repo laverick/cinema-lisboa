@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T06:09:27.059091Z",
+  "last_updated": "2026-12-19T11:56:54.345464Z",
   "scrape_date": "2026-12-19",
   "movies": [
     {
@@ -10561,11 +10561,18 @@
       "age_rating": "M/12",
       "director": null,
       "year": 2026,
-      "original_language": null,
-      "original_languages": [],
-      "ratings": null,
-      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/825125?tp=KM",
-      "plot_en": null,
+      "original_language": "English",
+      "original_languages": [
+        "English"
+      ],
+      "ratings": {
+        "imdb": "7.9",
+        "rt_critic": null,
+        "metacritic": "67",
+        "imdb_id": "tt31378509"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+      "plot_en": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
       "plot_pt": "Passaram-se 19 anos desde que Paul Atreides se tornou imperador.  Mas, depois de conquistar o Imp&#233;rio e liderar os Fremen numa revolu&#231;&#227;o que mudou o destino da Gal&#225;xia, v&#234;-se agora confrontado com uma rede de conspira&#231;&#245;es que p&#245;em em risco o seu dom&#237;nio.",
       "showtimes": [
         {
@@ -12776,11 +12783,18 @@
       "age_rating": "M/12",
       "director": null,
       "year": 2026,
-      "original_language": null,
-      "original_languages": [],
-      "ratings": null,
-      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/825059?tp=KM",
-      "plot_en": null,
+      "original_language": "English",
+      "original_languages": [
+        "English"
+      ],
+      "ratings": {
+        "imdb": "6.9",
+        "rt_critic": null,
+        "metacritic": "38",
+        "imdb_id": "tt21357150"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "plot_en": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
       "plot_pt": "&lt;p&gt;Mais de sete anos depois de &#8220;Vingadores: Endgame&#8221;, um dos filmes mais caros de sempre, bem como o filme com a maior bilheteira de sempre, os irm&#227;os Russo est&#227;o de volta ao Universo Cinematogr&#225;fico Marvel (UCM) com esta sequela que junta os Vingadores, os habitantes de Wakanda, os Novos Vingadores, o Quarteto Fant&#225;stico e os X-Men.",
       "showtimes": [
         {
@@ -18124,6 +18138,16 @@
       "location": "Lisboa",
       "lat": 38.736,
       "lng": -9.223,
+      "chain_url": "https://cinemacity.pt/"
+    },
+    {
+      "id": 17625,
+      "name": "Cinema City Alegro Setúbal",
+      "chain": "Cinema City",
+      "region": "Grande Lisboa",
+      "location": "Setúbal",
+      "lat": 38.5224,
+      "lng": -8.8941,
       "chain_url": "https://cinemacity.pt/"
     },
     {
