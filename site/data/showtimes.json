@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T05:28:05.765112Z",
+  "last_updated": "2026-12-21T15:00:52.050608Z",
   "scrape_date": "2026-12-21",
   "movies": [
     {
@@ -9803,48 +9803,6 @@
       ]
     },
     {
-      "id": 416218,
-      "title": "Angry Birds 3: O Filme",
-      "original_title": "The Angry Birds Movie 3",
-      "url": "/filme/angry-birds-3-filme-416218",
-      "genre": null,
-      "duration_min": null,
-      "age_rating": null,
-      "director": null,
-      "year": 2026,
-      "original_language": null,
-      "original_languages": [],
-      "ratings": null,
-      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/825092?tp=KM",
-      "plot_en": null,
-      "plot_pt": "A vida de Red mudou bastante desde as suas primeiras aventuras.  Agora casado com Silver e pai de tr&#234;s filhotes em fases de crescimento bastante desafiante, v&#234;-se perante o maior desafio que alguma vez enfrentou: conciliar as responsabilidades da vida familiar com a miss&#227;o de salvar o mundo.",
-      "showtimes": [
-        {
-          "cinema_id": 285110,
-          "sessions": [
-            {
-              "date": "2026-12-23",
-              "day_label": "QUARTA",
-              "times": [
-                {
-                  "time": "11h05",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "13h50",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": 416219,
       "title": "Jumanji: Mundo Aberto",
       "original_title": "Jumanji: Open World",
@@ -10901,6 +10859,48 @@
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 416218,
+      "title": "Angry Birds 3: O Filme",
+      "original_title": "The Angry Birds Movie 3",
+      "url": "/filme/angry-birds-3-filme-416218",
+      "genre": null,
+      "duration_min": null,
+      "age_rating": null,
+      "director": null,
+      "year": 2026,
+      "original_language": null,
+      "original_languages": [],
+      "ratings": null,
+      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/825092?tp=KM",
+      "plot_en": null,
+      "plot_pt": "A vida de Red mudou bastante desde as suas primeiras aventuras.  Agora casado com Silver e pai de tr&#234;s filhotes em fases de crescimento bastante desafiante, v&#234;-se perante o maior desafio que alguma vez enfrentou: conciliar as responsabilidades da vida familiar com a miss&#227;o de salvar o mundo.",
+      "showtimes": [
+        {
+          "cinema_id": 285110,
+          "sessions": [
+            {
+              "date": "2026-12-23",
+              "day_label": "QUARTA",
+              "times": [
+                {
+                  "time": "11h05",
+                  "dubbed": true,
+                  "tech_format": null,
+                  "inferred_vo": false
+                },
+                {
+                  "time": "13h50",
+                  "dubbed": true,
+                  "tech_format": null,
+                  "inferred_vo": false
                 }
               ]
             }
