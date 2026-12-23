@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T05:54:04.709773Z",
+  "last_updated": "2026-12-23T13:38:48.406444Z",
   "scrape_date": "2026-12-23",
   "movies": [
     {
@@ -1459,29 +1459,6 @@
           ]
         },
         {
-          "cinema_id": 54418,
-          "sessions": [
-            {
-              "date": "2026-12-23",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "13h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h40",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            }
-          ]
-        },
-        {
           "cinema_id": 80874,
           "sessions": [
             {
@@ -1840,29 +1817,6 @@
       "plot_en": "Meet the Cat in the Hat you don't know in an all-new, epic adventure where mischief, magic and mayhem reign supreme.",
       "plot_pt": "Devido &#224; sua inigual&#225;vel capacidade de transformar qualquer situa&#231;&#227;o num acontecimento imprevis&#237;vel, o desastrado Gato do Chap&#233;u recebe uma miss&#227;o especial do Instituto para a Institui&#231;&#227;o da Imagina&#231;&#227;o e Inspira&#231;&#227;o, onde trabalha h&#225; v&#225;rios anos.",
       "showtimes": [
-        {
-          "cinema_id": 187898,
-          "sessions": [
-            {
-              "date": "2026-12-23",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "11h20",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "16h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            }
-          ]
-        },
         {
           "cinema_id": 230335,
           "sessions": [
@@ -2435,23 +2389,6 @@
                 },
                 {
                   "time": "18h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "cinema_id": 187898,
-          "sessions": [
-            {
-              "date": "2026-12-23",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "19h10",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -4004,100 +3941,6 @@
       ]
     },
     {
-      "id": 416219,
-      "title": "Jumanji: Mundo Aberto",
-      "original_title": "Jumanji - Open World",
-      "url": "/filme/jumanji-mundo-aberto-416219",
-      "genre": null,
-      "duration_min": null,
-      "age_rating": null,
-      "director": null,
-      "year": 2026,
-      "original_language": null,
-      "original_languages": [],
-      "ratings": null,
-      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/825060?tp=KM",
-      "plot_en": null,
-      "plot_pt": "Depois das espantosas (e bastante aterradoras) aventuras em que quase ficaram perdidos numa outra dimens&#227;o, Spencer, Fridge, Bethany e Martha regressaram &#224;s suas vidas normais.  Mas, quando julgavam ter deixado Jumanji definitivamente para tr&#225;s, descobrem que o jogo acabou por ultrapassar os limites da consola e invadir o mundo real.",
-      "showtimes": [
-        {
-          "cinema_id": 169327,
-          "sessions": [
-            {
-              "date": "2026-12-23",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "15h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "cinema_id": 187898,
-          "sessions": [
-            {
-              "date": "2026-12-23",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "15h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "cinema_id": 285110,
-          "sessions": [
-            {
-              "date": "2026-12-23",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "16h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h25",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": 416111,
       "title": "The Hunger Games: Amanhecer na Ceifa",
       "original_title": "The Hunger Games - Sunrise on the Reaping",
@@ -4499,6 +4342,77 @@
                   "dubbed": true,
                   "tech_format": null,
                   "inferred_vo": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 416219,
+      "title": "Jumanji: Mundo Aberto",
+      "original_title": "Jumanji - Open World",
+      "url": "/filme/jumanji-mundo-aberto-416219",
+      "genre": null,
+      "duration_min": null,
+      "age_rating": null,
+      "director": null,
+      "year": 2026,
+      "original_language": null,
+      "original_languages": [],
+      "ratings": null,
+      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/825060?tp=KM",
+      "plot_en": null,
+      "plot_pt": "&lt;p&gt;Depois das espantosas (e bastante aterradoras) aventuras em que quase ficaram perdidos numa outra dimens&#227;o, Spencer, Fridge, Bethany e Martha regressaram &#224;s suas vidas normais.  Mas, quando julgavam ter deixado Jumanji definitivamente para tr&#225;s, descobrem que o jogo acabou por ultrapassar os limites da consola e invadir o mundo real.",
+      "showtimes": [
+        {
+          "cinema_id": 187898,
+          "sessions": [
+            {
+              "date": "2026-12-23",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "15h40",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                },
+                {
+                  "time": "21h50",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cinema_id": 285110,
+          "sessions": [
+            {
+              "date": "2026-12-23",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "16h15",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                },
+                {
+                  "time": "18h50",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                },
+                {
+                  "time": "21h25",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
                 }
               ]
             }
