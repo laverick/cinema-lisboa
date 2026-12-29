@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T02:22:45.013548Z",
+  "last_updated": "2026-12-29T10:50:14.725527Z",
   "scrape_date": "2026-12-29",
   "movies": [
     {
@@ -2181,7 +2181,7 @@
       },
       "poster_url": "https://m.media-amazon.com/images/M/MV5BMmEzYWMxNTgtMDQxYy00ZTk2LTk0MzYtMjEyNmQ4ZDdkYmNjXkEyXkFqcGc@._V1_QL75_UY562_CR234,0,380,562_.jpg",
       "plot_en": "A group of high school students sets off on a school trip to discover the ruins of Pompeii. They are seized by a sense of vertigo. They allow themselves to be overwhelmed by desire and anger, until they surrender completely.",
-      "plot_pt": "Com a aproxima&#231;&#227;o do fim do ano lectivo, um grupo de alunos franceses parte numa viagem de estudo at&#233; N&#225;poles para visitar as antigas ru&#237;nas de Pompeia, destru&#237;da pela erup&#231;&#227;o do Ves&#250;vio em 79 d. C.  &#192; medida que v&#227;o percorrendo as ruas da velha cidade, acompanhados pelos ensinamentos da professora de Hist&#243;ria, a jornada vai-se transformando numa experi&#234;ncia de autodescoberta e crescimento pessoal.",
+      "plot_pt": "Com a aproximação do fim do ano lectivo, um grupo de alunos franceses parte numa viagem de estudo até Nápoles para visitar as antigas ruínas de Pompeia, destruída pela erupção do Vesúvio em 79 d. C.  À medida que vão percorrendo as ruas da velha cidade, acompanhados pelos ensinamentos da professora de História, a jornada vai-se transformando numa experiência de autodescoberta e crescimento pessoal.",
       "showtimes": [
         {
           "cinema_id": 17714,
@@ -3250,11 +3250,21 @@
       "age_rating": "M/12",
       "director": null,
       "year": 2026,
-      "original_language": null,
-      "original_languages": [],
-      "ratings": null,
-      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/824920?tp=KM",
-      "plot_en": null,
+      "original_language": "English",
+      "original_languages": [
+        "English",
+        "German",
+        "Yiddish",
+        "Hebrew"
+      ],
+      "ratings": {
+        "imdb": "6.3",
+        "rt_critic": "38%",
+        "metacritic": "39",
+        "imdb_id": "tt34966140"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BOGI0NjhmMmEtNDAxZC00MDFjLThlNzUtYTUwMDkzMjMxNGIzXkEyXkFqcGc@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+      "plot_en": "When Henry Focker plans to marry his strong-willed life coach girlfriend Olivia, his father Greg grows suspicious despite the family's warm welcome. His attempts to unmask her spark a rivalry that throws a family weekend into chaos.",
       "plot_pt": "Depois de muitas atribula&#231;&#245;es e provas dadas para conquistar a aprova&#231;&#227;o dos sogros, Greg Focker v&#234;-se agora do outro lado da barricada e prepara-se para conhecer Olivia, a mulher que Henry, o filho, escolheu para se casar. \r\n\r\nHenry est&#225; apaixonado e decidido a viver feliz para sempre com uma rapariga cheia de car&#225;cter, mas que, infelizmente, poder&#225; ser um pouco mais autorit&#225;ria do que seria desej&#225;vel.",
       "showtimes": [
         {
@@ -6593,11 +6603,18 @@
       "age_rating": null,
       "director": null,
       "year": 2026,
-      "original_language": null,
-      "original_languages": [],
-      "ratings": null,
-      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/825060?tp=KM",
-      "plot_en": null,
+      "original_language": "English",
+      "original_languages": [
+        "English"
+      ],
+      "ratings": {
+        "imdb": "6.2",
+        "rt_critic": null,
+        "metacritic": "43",
+        "imdb_id": "tt26735127"
+      },
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+      "plot_en": "The players have escaped the ever-changing jungles of Jumanji, but this time the game breaks free of its console, unleashing chaos into our world.",
       "plot_pt": "&lt;p&gt;Depois das espantosas (e bastante aterradoras) aventuras em que quase ficaram perdidos numa outra dimens&#227;o, Spencer, Fridge, Bethany e Martha regressaram &#224;s suas vidas normais.  Mas, quando julgavam ter deixado Jumanji definitivamente para tr&#225;s, descobrem que o jogo acabou por ultrapassar os limites da consola e invadir o mundo real.",
       "showtimes": [
         {
@@ -7416,9 +7433,9 @@
         "English"
       ],
       "ratings": {
-        "imdb": "7.6",
+        "imdb": "7.3",
         "rt_critic": "67%",
-        "metacritic": "56",
+        "metacritic": "55",
         "imdb_id": "tt32558705"
       },
       "poster_url": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
@@ -7916,16 +7933,6 @@
       "lat": 38.7372,
       "lng": -9.1537,
       "chain_url": "https://www.medeiafilmes.com/"
-    },
-    {
-      "id": 17547,
-      "name": "Turim",
-      "chain": "Other",
-      "region": "Lisboa",
-      "location": "Lisboa",
-      "lat": null,
-      "lng": null,
-      "chain_url": ""
     },
     {
       "id": 54418,
