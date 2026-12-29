@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28T18:58:26.174609Z",
-  "scrape_date": "2026-12-28",
+  "last_updated": "2026-12-29T02:22:45.013548Z",
+  "scrape_date": "2026-12-29",
   "movies": [
     {
       "id": 416056,
@@ -27,40 +27,11 @@
       "plot_pt": "Tr&#234;s homens a viver em tr&#234;s &#233;pocas distintas em Espanha: 1932, 1937 e 2017.  Em contextos pol&#237;ticos radicalmente diferentes, Carlos, Sebasti&#225;n e Alberto confrontam-se com o desejo, a intoler&#226;ncia e o peso hist&#243;rico do pa&#237;s.",
       "showtimes": [
         {
-          "cinema_id": 270072,
-          "sessions": [
-            {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "14h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        },
-        {
           "cinema_id": 17532,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "20h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "20h50",
@@ -72,7 +43,7 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "20h50",
@@ -88,7 +59,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -106,26 +77,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "15h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h35",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h50",
@@ -147,7 +100,7 @@
           "cinema_id": 169327,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -159,20 +112,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "18h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "18h10",
@@ -188,7 +129,7 @@
           "cinema_id": 187898,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -200,20 +141,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "21h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "21h00",
@@ -229,20 +158,8 @@
           "cinema_id": 221112,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "21h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "21h10",
@@ -254,54 +171,10 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "21h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 22903,
-      "title": "A Dama de Xangai",
-      "original_title": "The Lady from Shanghai",
-      "url": "/filme/a-dama-de-xangai-22903",
-      "genre": null,
-      "duration_min": 85,
-      "age_rating": null,
-      "director": null,
-      "year": 1948,
-      "original_language": "English",
-      "original_languages": [
-        "English",
-        "Cantonese"
-      ],
-      "ratings": {
-        "imdb": "7.5",
-        "rt_critic": "86%",
-        "metacritic": null,
-        "imdb_id": "tt0040525"
-      },
-      "poster_url": "https://m.media-amazon.com/images/M/MV5BYzg0MjA0OTAtYzA5YS00ZWNhLThiODQtMThhMjY2ZTVlMjhiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
-      "plot_en": "Fascinated by a gorgeous woman, a seaman joins a bizarre yachting cruise and ends up mired in a complex murder plot.",
-      "plot_pt": "Narrado na primeira pessoa por Michael O'Hara (Orson Welles), &quot;A Dama de Xangai&quot; &#233; um drama sobre a atrac&#231;&#227;o inevit&#225;vel de um homem por uma mulher enigm&#225;tica e sensual (Rita Hayworth).  Trata-se de um cl&#225;ssico do filme negro, com Hayworth, que &#224; data de rodagem do filme era casada com Welles, a desempenhar mais uma vez o papel de mulher fatal, que acabou por se lhe colar como uma segunda pele.",
-      "showtimes": [
-        {
-          "cinema_id": 17541,
-          "sessions": [
-            {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "17h45",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -341,7 +214,7 @@
           "sessions": [
             {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "21h00",
@@ -376,38 +249,8 @@
           "cinema_id": 17532,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "10h40",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "13h25",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h50",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "18h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "10h40",
@@ -437,7 +280,7 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "10h40",
@@ -471,7 +314,7 @@
           "cinema_id": 17538,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -501,38 +344,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "13h20",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h45",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "18h20",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h00",
@@ -566,38 +379,8 @@
           "cinema_id": 17563,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "10h45",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "12h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h10",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "17h50",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "12h30",
@@ -621,7 +404,7 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "10h45",
@@ -655,7 +438,7 @@
           "cinema_id": 17585,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -685,38 +468,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "13h45",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "16h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "18h45",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h00",
@@ -750,38 +503,8 @@
           "cinema_id": 17586,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "11h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "13h40",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "16h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "18h50",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "16h15",
@@ -799,7 +522,7 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h00",
@@ -833,7 +556,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -857,32 +580,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h45",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "16h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "18h45",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h45",
@@ -910,7 +609,7 @@
           "cinema_id": 80874,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -940,38 +639,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "13h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "16h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "18h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h00",
@@ -1005,7 +674,7 @@
           "cinema_id": 169327,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -1023,26 +692,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "15h35",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "17h45",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h35",
@@ -1064,7 +715,7 @@
           "cinema_id": 187898,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -1100,44 +751,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "13h40",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h25",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "17h45",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "19h20",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h30",
@@ -1177,7 +792,7 @@
           "cinema_id": 221112,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -1195,26 +810,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h25",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h35",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h25",
@@ -1236,7 +833,7 @@
           "cinema_id": 230335,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -1266,38 +863,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h45",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "16h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "18h45",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "21h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h45",
@@ -1331,7 +898,7 @@
           "cinema_id": 285110,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -1355,32 +922,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h05",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "13h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h40",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h05",
@@ -1439,7 +982,7 @@
           "sessions": [
             {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "19h30",
@@ -1474,7 +1017,7 @@
           "cinema_id": 17538,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -1498,32 +1041,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "16h10",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "19h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h30",
@@ -1551,7 +1070,7 @@
           "cinema_id": 17563,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -1569,26 +1088,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "12h50",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "12h50",
@@ -1610,7 +1111,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -1628,26 +1129,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "14h10",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "16h20",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "14h10",
@@ -1669,7 +1152,7 @@
           "cinema_id": 187898,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -1693,32 +1176,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "13h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h15",
@@ -1746,7 +1205,7 @@
           "cinema_id": 221112,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -1758,20 +1217,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "15h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h15",
@@ -1787,26 +1234,8 @@
           "cinema_id": 230335,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "13h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h55",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "15h55",
@@ -1818,7 +1247,7 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h30",
@@ -1840,7 +1269,7 @@
           "cinema_id": 285110,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -1852,20 +1281,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "10h40",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "10h40",
@@ -1900,7 +1317,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -1912,20 +1329,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "18h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "18h10",
@@ -1970,7 +1375,7 @@
           "sessions": [
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "19h30",
@@ -2005,7 +1410,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -2023,26 +1428,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "17h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "17h30",
@@ -2064,7 +1451,7 @@
           "cinema_id": 169327,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -2076,20 +1463,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "21h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "21h20",
@@ -2105,7 +1480,7 @@
           "cinema_id": 187898,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -2117,20 +1492,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "18h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "18h50",
@@ -2146,7 +1509,7 @@
           "cinema_id": 221112,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -2158,20 +1521,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "18h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "18h20",
@@ -2210,40 +1561,11 @@
       "plot_pt": "&lt;p&gt;Jordan Firstman tem trabalhado como argumentista em s&#233;ries como &#8220;Search Party&#8221;, &#8220;The Other Two&#8221; ou &#8220;Big Mouth&#8221;, al&#233;m de actor em filmes como &#8220;Rotting in the Sun&#8221;, de Sebasti&#225;n Silva, ou na recente s&#233;rie &#8220;I Love L.",
       "showtimes": [
         {
-          "cinema_id": 270072,
-          "sessions": [
-            {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "21h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        },
-        {
           "cinema_id": 17714,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "14h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "21h15",
@@ -2259,32 +1581,8 @@
           "cinema_id": 17532,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "12h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "15h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "15h50",
@@ -2302,7 +1600,7 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "12h40",
@@ -2330,7 +1628,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -2348,26 +1646,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "16h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "16h00",
@@ -2389,7 +1669,7 @@
           "cinema_id": 221112,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -2401,20 +1681,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "21h25",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "21h25",
@@ -2431,7 +1699,7 @@
           "sessions": [
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h30",
@@ -2471,20 +1739,8 @@
           "cinema_id": 17532,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "21h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "21h10",
@@ -2496,89 +1752,10 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "21h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 18683,
-      "title": "Crash",
-      "original_title": "Crash",
-      "url": "/filme/crash-18683",
-      "genre": null,
-      "duration_min": 100,
-      "age_rating": "M/18",
-      "director": null,
-      "year": 1996,
-      "original_language": "English",
-      "original_languages": [
-        "English"
-      ],
-      "ratings": {
-        "imdb": "4.4",
-        "rt_critic": null,
-        "metacritic": null,
-        "imdb_id": "tt0115965"
-      },
-      "poster_url": "https://m.media-amazon.com/images/M/MV5BMDdjMjA1MGItMThkMS00ZmMyLWJjMWEtNDBkOGMxMWUyNjc3XkEyXkFqcGdeQXVyMTY5Nzc4MDY@._V1_SX300.jpg",
-      "plot_en": "Nuclear submarine USS Ulysses rescues supposed victims of a boat disaster, who turn out to be terrorists intent on capturing nuclear weapons aboard the sub. Only a former SEAL can save the day by sliding aboard while the sub is underwater.",
-      "plot_pt": "&lt;p&gt;Um dos maiores &#234;xitos da carreira de David Cronenberg e, tamb&#233;m, um dos seus filmes mais controversos e pol&#233;micos.  Adaptado do romance de J. G.  Ballard, &#8220;Crash&#8221; &#233; um filme demencial sobre o fasc&#237;nio do sexo e da morte sobre rodas.",
-      "showtimes": [
-        {
-          "cinema_id": 17541,
-          "sessions": [
-            {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "22h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 40223,
-      "title": "Dr. Estranhoamor",
-      "original_title": "Dr. Strangelove / How I Learned to Stop Worrying and Love the Bomb",
-      "url": "/filme/dr-estranhoamor-40223",
-      "genre": null,
-      "duration_min": 93,
-      "age_rating": null,
-      "director": null,
-      "year": 1964,
-      "original_language": null,
-      "original_languages": [],
-      "ratings": null,
-      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/755689?tp=KM",
-      "plot_en": null,
-      "plot_pt": "&#201; uma das melhores com&#233;dias negras de sempre, o filme mais engra&#231;ado sobre a era nuclear e uma das obras-primas de Stanley Kubrick.  &quot;Dr.  Estranhoamor&quot; est&#225; recheado de fabulosas interpreta&#231;&#245;es c&#243;micas - destaque para Peter Sellers, que interpreta tr&#234;s personagens, e para a interpreta&#231;&#227;o de George C.",
-      "showtimes": [
-        {
-          "cinema_id": 17541,
-          "sessions": [
-            {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "19h45",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -2617,20 +1794,8 @@
           "cinema_id": 169327,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "15h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "15h40",
@@ -2646,26 +1811,8 @@
           "cinema_id": 17538,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "21h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "24h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "21h10",
@@ -2683,7 +1830,7 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "21h10",
@@ -2705,7 +1852,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -2717,20 +1864,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "15h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h30",
@@ -2746,7 +1881,7 @@
           "cinema_id": 187898,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -2758,20 +1893,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "15h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h40",
@@ -2787,7 +1910,7 @@
           "cinema_id": 285110,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -2799,20 +1922,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "16h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "16h30",
@@ -2854,10 +1965,27 @@
       "plot_pt": "No Ver&#227;o de 1949, ap&#243;s 16 anos de ex&#237;lio, primeiro na Su&#237;&#231;a e depois nos EUA, o escritor Thomas Mann (1875-1955), regressa &#224; Alemanha para participar nas celebra&#231;&#245;es do 200. &#186; anivers&#225;rio do nascimento de Goethe (1749&#8211;1832).",
       "showtimes": [
         {
+          "cinema_id": 17541,
+          "sessions": [
+            {
+              "date": "2026-12-29",
+              "day_label": "Hoje",
+              "times": [
+                {
+                  "time": "17h30",
+                  "dubbed": false,
+                  "tech_format": null,
+                  "inferred_vo": true
+                }
+              ]
+            }
+          ]
+        },
+        {
           "cinema_id": 17714,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -2869,20 +1997,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "16h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "16h45",
@@ -2898,7 +2014,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -2916,26 +2032,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "19h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h40",
@@ -2957,7 +2055,7 @@
           "cinema_id": 221112,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -2981,32 +2079,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "19h05",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h15",
@@ -3022,23 +2096,6 @@
                 },
                 {
                   "time": "19h05",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "cinema_id": 17541,
-          "sessions": [
-            {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "17h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -3052,7 +2109,7 @@
           "sessions": [
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "14h30",
@@ -3088,7 +2145,7 @@
           "sessions": [
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "18h30",
@@ -3130,20 +2187,8 @@
           "cinema_id": 17714,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "21h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "14h00",
@@ -3155,7 +2200,7 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "21h15",
@@ -3200,7 +2245,7 @@
           "sessions": [
             {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "21h30",
@@ -3245,7 +2290,7 @@
           "sessions": [
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "20h30",
@@ -3280,7 +2325,7 @@
           "cinema_id": 17532,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -3304,32 +2349,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "16h10",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "18h50",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h00",
@@ -3357,7 +2378,7 @@
           "cinema_id": 17538,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -3381,32 +2402,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "12h35",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h10",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "18h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "12h35",
@@ -3434,7 +2431,7 @@
           "cinema_id": 17563,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -3464,38 +2461,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "10h40",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "13h10",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "16h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "19h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "10h40",
@@ -3529,7 +2496,7 @@
           "cinema_id": 17585,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -3547,26 +2514,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "14h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "17h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "14h30",
@@ -3588,7 +2537,7 @@
           "cinema_id": 17586,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -3618,38 +2567,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "10h40",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "12h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "18h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "10h40",
@@ -3683,7 +2602,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -3701,26 +2620,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h55",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h30",
@@ -3742,7 +2643,7 @@
           "cinema_id": 80874,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -3772,38 +2673,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "10h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "13h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h20",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "18h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "10h30",
@@ -3837,26 +2708,8 @@
           "cinema_id": 169327,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "15h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "17h50",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "14h30",
@@ -3874,7 +2727,7 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h30",
@@ -3896,7 +2749,7 @@
           "cinema_id": 187898,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -3926,38 +2779,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h35",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "13h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h20",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "17h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h35",
@@ -3991,26 +2814,8 @@
           "cinema_id": 230335,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "13h10",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h45",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "15h45",
@@ -4022,7 +2827,7 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h10",
@@ -4044,7 +2849,7 @@
           "cinema_id": 285110,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -4080,44 +2885,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "13h25",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "16h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "18h35",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "21h05",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h00",
@@ -4176,7 +2945,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -4188,20 +2957,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "21h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "21h00",
@@ -4240,39 +2997,10 @@
       "plot_pt": "Baseado no &#8220;thriller&#8221; er&#243;tico &#8220;A Mulher Infiel&#8221;, realizado pelo franc&#234;s Claude Chabrol em 1969, este filme do russo Andrey Zvyagintsev (&#8220;O Regresso&#8221;, &#8220;Elena&#8221;), uma co-produ&#231;&#227;o francesa, alem&#227; e let&#227;, conta a hist&#243;ria de um casal a viver numa pequena cidade russa em 2022.",
       "showtimes": [
         {
-          "cinema_id": 270072,
-          "sessions": [
-            {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "17h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
-              "date": "2026-12-30",
-              "day_label": "QUARTA",
-              "times": [
-                {
-                  "time": "18h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        },
-        {
           "cinema_id": 17714,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -4284,20 +3012,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "18h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "18h30",
@@ -4313,7 +3029,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -4331,7 +3047,7 @@
               ]
             },
             {
-              "date": "2026-12-29",
+              "date": "2026-12-30",
               "day_label": "Amanhã",
               "times": [
                 {
@@ -4347,19 +3063,18 @@
                   "inferred_vo": true
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "cinema_id": 270072,
+          "sessions": [
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
-                  "time": "18h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h20",
+                  "time": "18h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -4391,7 +3106,7 @@
           "cinema_id": 221112,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -4403,20 +3118,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h20",
@@ -4433,7 +3136,7 @@
           "sessions": [
             {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "14h30",
@@ -4445,53 +3148,10 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "16h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 73281,
-      "title": "O Capitão Sem Barco",
-      "original_title": "Don't Give Up the Ship",
-      "url": "/filme/o-capitao-sem-barco-73281",
-      "genre": null,
-      "duration_min": 89,
-      "age_rating": null,
-      "director": null,
-      "year": 1959,
-      "original_language": "English",
-      "original_languages": [
-        "English"
-      ],
-      "ratings": {
-        "imdb": "6.3",
-        "rt_critic": null,
-        "metacritic": null,
-        "imdb_id": "tt0052749"
-      },
-      "poster_url": "https://m.media-amazon.com/images/M/MV5BOWFiOTY2MjAtOTVmYS00MzUzLWJlYTktNTkzZjZiZGE5NGM3XkEyXkFqcGc@._V1_SX300.jpg",
-      "plot_en": "During the 1950s, a military panel grills Junior Officer John Paul Steckler to find the whereabouts of a Navy destroyer that he temporarily commanded during WWII and is missing.",
-      "plot_pt": "Um dos melhores filmes com Jerry Lewis após a separação de Dean Martin, e antes de se iniciar na realização.  Em \"Don't Give Up the Ship\", Jerry é um oficial da Marinha que perde o seu couraçado durante a guerra e não se recorda onde nem como! Um argumento divertido é o campo para Jerry soltar as rédeas ao seu estilo e humor.",
-      "showtimes": [
-        {
-          "cinema_id": 17536,
-          "sessions": [
-            {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "15h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -4530,7 +3190,7 @@
           "cinema_id": 187898,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -4542,20 +3202,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h15",
@@ -4571,26 +3219,8 @@
           "cinema_id": 230335,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "13h35",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "16h00",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h35",
@@ -4631,7 +3261,7 @@
           "cinema_id": 17532,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -4643,20 +3273,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "20h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "20h30",
@@ -4672,7 +3290,7 @@
           "cinema_id": 17538,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -4690,26 +3308,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "21h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "23h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "21h00",
@@ -4731,7 +3331,7 @@
           "cinema_id": 17563,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -4743,20 +3343,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "20h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "20h15",
@@ -4772,7 +3360,7 @@
           "cinema_id": 17585,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -4784,20 +3372,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "20h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "20h00",
@@ -4813,7 +3389,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -4831,26 +3407,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "18h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h25",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "18h40",
@@ -4872,7 +3430,7 @@
           "cinema_id": 80874,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -4884,20 +3442,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "20h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "20h45",
@@ -4913,7 +3459,7 @@
           "cinema_id": 230335,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -4925,20 +3471,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "18h25",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "18h25",
@@ -4954,7 +3488,7 @@
           "cinema_id": 285110,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -4978,32 +3512,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "14h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "19h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h35",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "14h10",
@@ -5051,42 +3561,6 @@
           "sessions": [
             {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "19h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 344265,
-      "title": "Performance",
-      "original_title": "Performance",
-      "url": "/filme/performance-344265",
-      "genre": null,
-      "duration_min": 100,
-      "age_rating": "M/16",
-      "director": null,
-      "year": 1968,
-      "original_language": null,
-      "original_languages": [],
-      "ratings": null,
-      "poster_url": "",
-      "plot_en": null,
-      "plot_pt": "Segundo Marianne Faithfull, este &#233; o filme que melhor captou um certo esp&#237;rito da Londres dos anos sessenta, &#8220;a Chelsea das pop stars senhoris&#8221;.  Nas palavras do cr&#237;tico Peter Wollen, &#8220;Performance&#8221;  &#233; &#8220;uma estranha vis&#227;o da Inglaterra como o seu pr&#243;prio duplo fant&#225;stico&#8221;.",
-      "showtimes": [
-        {
-          "cinema_id": 17536,
-          "sessions": [
-            {
-              "date": "2026-12-28",
               "day_label": "Hoje",
               "times": [
                 {
@@ -5122,7 +3596,7 @@
           "cinema_id": 187898,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -5134,20 +3608,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h20",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h20",
@@ -5163,7 +3625,7 @@
           "cinema_id": 285110,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -5175,20 +3637,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h15",
@@ -5205,7 +3655,7 @@
           "sessions": [
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h40",
@@ -5248,7 +3698,7 @@
           "sessions": [
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "21h30",
@@ -5291,7 +3741,7 @@
           "sessions": [
             {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "13h30",
@@ -5336,7 +3786,7 @@
           "sessions": [
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "16h00",
@@ -5379,89 +3829,10 @@
           "sessions": [
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 32896,
-      "title": "Shining",
-      "original_title": "The Shining - 45th Anniversary",
-      "url": "/filme/shining-32896",
-      "genre": null,
-      "duration_min": 146,
-      "age_rating": "M/16",
-      "director": null,
-      "year": 1980,
-      "original_language": "English",
-      "original_languages": [
-        "English"
-      ],
-      "ratings": {
-        "imdb": "8.4",
-        "rt_critic": "75%",
-        "metacritic": "68",
-        "imdb_id": "tt0081505"
-      },
-      "poster_url": "https://m.media-amazon.com/images/M/MV5BNmM5ZThhY2ItOGRjOS00NzZiLWEwYTItNDgyMjFkOTgxMmRiXkEyXkFqcGc@._V1_QL75_UX380_CR0,8,380,562_.jpg",
-      "plot_en": "A family heads to an isolated hotel for the winter, where a sinister presence influences the father into violence. At the same time, his psychic son sees horrifying forebodings from both the past and the future.",
-      "plot_pt": "Realizado em 1980, esta obra-prima de Stanley Kubrick ainda hoje provoca ades&#245;es entusi&#225;sticas ou rejei&#231;&#245;es perempt&#243;rias.  Se o autor dos aclamados&#160;2001: Odisseia no Espa&#231;o&#160;(1968),&#160;Laranja Mec&#226;nica&#160;(1971),&#160;Nascido Para Matar&#160;(1987) olhou&#160;sempre&#160;de cima os g&#233;neros cl&#225;ssicos, esta incurs&#227;o pelo terror &#233; um dos mais gelados e cerebrais filmes do autor.",
-      "showtimes": [
-        {
-          "cinema_id": 17541,
-          "sessions": [
-            {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "15h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 23738,
-      "title": "Sonata de Outono",
-      "original_title": "Höstsonaten",
-      "url": "/filme/sonata-de-outono-23738",
-      "genre": null,
-      "duration_min": 90,
-      "age_rating": "M/12",
-      "director": null,
-      "year": 1978,
-      "original_language": null,
-      "original_languages": [],
-      "ratings": null,
-      "poster_url": "https://imagens.publicocdn.com/imagens.aspx/412263?tp=KM",
-      "plot_en": null,
-      "plot_pt": "Ingmar Bergman orquestra o terr&#237;vel confronto entre uma m&#227;e e uma filha no filme que marcou o regresso aos ecr&#227;s de Ingrid Bergman.  Foi o primeiro, e &#250;nico, encontro entre o mais famoso realizador e a maior vedeta suecos, e para al&#233;m disso conta-se que Bergman estava deleitado por juntar tamb&#233;m no mesmo ecr&#227; a sua anterior companheira, Liv Ullman, e a filha de ambos, Linn (que faz a personagem da m&#227;e enquanto crian&#231;a).",
-      "showtimes": [
-        {
-          "cinema_id": 17541,
-          "sessions": [
-            {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "13h00",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -5494,7 +3865,7 @@
           "sessions": [
             {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "15h30",
@@ -5529,7 +3900,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -5547,26 +3918,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h25",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h25",
@@ -5615,7 +3968,7 @@
           "sessions": [
             {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "16h30",
@@ -5658,7 +4011,7 @@
           "sessions": [
             {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "21h30",
@@ -5693,7 +4046,7 @@
           "cinema_id": 17532,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -5705,20 +4058,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "21h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "21h30",
@@ -5734,7 +4075,7 @@
           "cinema_id": 17563,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -5746,20 +4087,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "21h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "21h50",
@@ -5775,7 +4104,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -5793,26 +4122,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h35",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "19h05",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h35",
@@ -5834,7 +4145,7 @@
           "cinema_id": 187898,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -5852,26 +4163,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "17h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "19h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "17h40",
@@ -5919,32 +4212,8 @@
           "cinema_id": 17532,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "10h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "14h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "17h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "14h30",
@@ -5962,7 +4231,7 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "10h30",
@@ -5990,7 +4259,7 @@
           "cinema_id": 17538,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -6002,20 +4271,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "10h45",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "10h45",
@@ -6031,7 +4288,7 @@
           "cinema_id": 17585,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -6055,32 +4312,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h30",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "14h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "17h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h30",
@@ -6108,7 +4341,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -6126,26 +4359,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h10",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                },
-                {
-                  "time": "15h45",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h10",
@@ -6167,7 +4382,7 @@
           "cinema_id": 80874,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -6179,20 +4394,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h15",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h15",
@@ -6208,7 +4411,7 @@
           "cinema_id": 187898,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -6220,20 +4423,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h40",
-                  "dubbed": true,
-                  "tech_format": null,
-                  "inferred_vo": false
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h40",
@@ -6272,46 +4463,11 @@
       "plot_pt": "Depois de a Theranos, empresa de biotecnologia que fundou em 2003 e que chegou a ser avaliada em milhares de milh&#245;es de d&#243;lares, se ter revelado uma fraude, a norte-americana Elizabeth Holmes (n.  1984) foi condenada a 11 anos e tr&#234;s meses de pris&#227;o efectiva.",
       "showtimes": [
         {
-          "cinema_id": 17547,
-          "sessions": [
-            {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "19h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        },
-        {
           "cinema_id": 17538,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "13h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "16h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "16h40",
@@ -6323,7 +4479,7 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h00",
@@ -6345,7 +4501,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -6363,26 +4519,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "15h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h45",
@@ -6404,7 +4542,7 @@
           "cinema_id": 221112,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -6416,20 +4554,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "17h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "17h45",
@@ -6471,7 +4597,7 @@
           "cinema_id": 17532,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -6495,32 +4621,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "16h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h10",
@@ -6548,7 +4650,7 @@
           "cinema_id": 17538,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -6596,56 +4698,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "15h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h35",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "13h40",
-                  "dubbed": false,
-                  "tech_format": "IMAX",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h00",
-                  "dubbed": false,
-                  "tech_format": "IMAX",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h30",
-                  "dubbed": false,
-                  "tech_format": "IMAX",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "23h50",
-                  "dubbed": false,
-                  "tech_format": "IMAX",
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h20",
@@ -6697,56 +4751,8 @@
           "cinema_id": 17563,
           "sessions": [
             {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "13h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "10h40",
-                  "dubbed": false,
-                  "tech_format": "IMAX",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "14h00",
-                  "dubbed": false,
-                  "tech_format": "IMAX",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h10",
-                  "dubbed": false,
-                  "tech_format": "IMAX",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h40",
-                  "dubbed": false,
-                  "tech_format": "IMAX",
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "17h00",
@@ -6788,7 +4794,7 @@
             },
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h30",
@@ -6840,7 +4846,7 @@
           "cinema_id": 17585,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -6864,32 +4870,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "14h00",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h45",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h30",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "14h00",
@@ -6917,7 +4899,7 @@
           "cinema_id": 17586,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -6947,38 +4929,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "23h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h40",
@@ -7012,7 +4964,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -7054,50 +5006,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "15h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "16h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h05",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h30",
@@ -7143,7 +5053,7 @@
           "cinema_id": 80874,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -7167,32 +5077,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h45",
@@ -7220,7 +5106,7 @@
           "cinema_id": 169327,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -7250,38 +5136,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "15h25",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h35",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h25",
@@ -7315,7 +5171,7 @@
           "cinema_id": 187898,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -7351,44 +5207,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "15h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h40",
@@ -7428,7 +5248,7 @@
           "cinema_id": 221112,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -7446,26 +5266,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "15h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h20",
@@ -7487,7 +5289,7 @@
           "cinema_id": 230335,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -7529,50 +5331,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "14h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h25",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h35",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "14h50",
@@ -7618,7 +5378,7 @@
           "cinema_id": 285110,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -7648,38 +5408,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "12h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "15h35",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h25",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "12h40",
@@ -7739,7 +5469,7 @@
           "cinema_id": 17532,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -7769,38 +5499,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "10h20",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "13h50",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h20",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h00",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "10h20",
@@ -7834,7 +5534,7 @@
           "cinema_id": 17538,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -7900,74 +5600,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "20h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "00h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "11h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "14h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "12h50",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "16h20",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h00",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "23h30",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "20h50",
@@ -8037,7 +5671,7 @@
           "cinema_id": 17563,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -8085,56 +5719,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "12h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "16h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "11h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "15h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "22h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "12h40",
@@ -8186,7 +5772,7 @@
           "cinema_id": 17585,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -8222,44 +5808,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h15",
-                  "dubbed": false,
-                  "tech_format": "3D",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "13h15",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h00",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h00",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h15",
@@ -8299,7 +5849,7 @@
           "cinema_id": 17586,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -8359,68 +5909,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h10",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "16h50",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h30",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "23h50",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "10h50",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "14h10",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h50",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h30",
-                  "dubbed": false,
-                  "tech_format": "ATMOS",
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h10",
@@ -8484,7 +5974,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -8532,56 +6022,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "14h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "15h05",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h25",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h20",
@@ -8633,7 +6075,7 @@
           "cinema_id": 80874,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -8657,32 +6099,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "14h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "14h00",
@@ -8710,7 +6128,7 @@
           "cinema_id": 169327,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -8758,56 +6176,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "15h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "16h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h25",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h20",
@@ -8859,7 +6229,7 @@
           "cinema_id": 187898,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -8925,74 +6295,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h35",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "13h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "15h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "16h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h25",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h35",
@@ -9062,7 +6366,7 @@
           "cinema_id": 221112,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -9086,32 +6390,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "15h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h10",
@@ -9139,7 +6419,7 @@
           "cinema_id": 230335,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -9187,56 +6467,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "13h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "14h35",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "17h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h25",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h20",
@@ -9288,7 +6520,7 @@
           "cinema_id": 285110,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -9318,38 +6550,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "12h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "15h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "12h00",
@@ -9402,7 +6604,7 @@
           "cinema_id": 17532,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -9432,38 +6634,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "12h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "15h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "12h50",
@@ -9497,7 +6669,7 @@
           "cinema_id": 17538,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -9533,44 +6705,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "16h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "00h05",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h10",
@@ -9610,7 +6746,7 @@
           "cinema_id": 17563,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -9646,44 +6782,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "13h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "16h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "19h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "22h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h00",
@@ -9723,7 +6823,7 @@
           "cinema_id": 17585,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -9759,44 +6859,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "12h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "15h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "19h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "12h45",
@@ -9836,7 +6900,7 @@
           "cinema_id": 17586,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -9872,44 +6936,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "12h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "15h25",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "00h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "12h40",
@@ -9949,7 +6977,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -9979,38 +7007,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "16h05",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h55",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h15",
@@ -10044,7 +7042,7 @@
           "cinema_id": 80874,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -10074,38 +7072,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "12h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "15h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "12h40",
@@ -10139,7 +7107,7 @@
           "cinema_id": 169327,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -10163,32 +7131,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "15h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h45",
@@ -10216,7 +7160,7 @@
           "cinema_id": 187898,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -10240,32 +7184,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "15h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h50",
@@ -10293,7 +7213,7 @@
           "cinema_id": 230335,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -10329,44 +7249,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "13h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "16h05",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h55",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h45",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "13h15",
@@ -10406,7 +7290,7 @@
           "cinema_id": 285110,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -10442,44 +7326,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "11h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "13h25",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "16h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "18h55",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "11h00",
@@ -10539,7 +7387,7 @@
           "sessions": [
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "14h45",
@@ -10581,7 +7429,7 @@
           "cinema_id": 17538,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -10599,26 +7447,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "20h15",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "00h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "20h15",
@@ -10640,7 +7470,7 @@
           "cinema_id": 17563,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -10658,26 +7488,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "17h40",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "20h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "17h40",
@@ -10699,7 +7511,7 @@
           "cinema_id": 17586,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -10711,20 +7523,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "21h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "21h20",
@@ -10740,7 +7540,7 @@
           "cinema_id": 54418,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -10758,26 +7558,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "18h30",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "18h30",
@@ -10799,7 +7581,7 @@
           "cinema_id": 187898,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -10817,26 +7599,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "15h10",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h35",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "15h10",
@@ -10858,7 +7622,7 @@
           "cinema_id": 230335,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -10876,26 +7640,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "18h20",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "18h20",
@@ -10917,7 +7663,7 @@
           "cinema_id": 285110,
           "sessions": [
             {
-              "date": "2026-12-28",
+              "date": "2026-12-29",
               "day_label": "Hoje",
               "times": [
                 {
@@ -10935,26 +7681,8 @@
               ]
             },
             {
-              "date": "2026-12-29",
-              "day_label": "Amanhã",
-              "times": [
-                {
-                  "time": "17h50",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                },
-                {
-                  "time": "21h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            },
-            {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "17h50",
@@ -11003,7 +7731,7 @@
           "sessions": [
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "18h00",
@@ -11047,89 +7775,10 @@
           "sessions": [
             {
               "date": "2026-12-30",
-              "day_label": "QUARTA",
+              "day_label": "Amanhã",
               "times": [
                 {
                   "time": "10h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 416378,
-      "title": "Torre de Introspecção",
-      "original_title": "Mikaeri No To",
-      "url": "/filme/torre-de-introspeccao-416378",
-      "genre": null,
-      "duration_min": 111,
-      "age_rating": "M/12",
-      "director": null,
-      "year": 1941,
-      "original_language": null,
-      "original_languages": [],
-      "ratings": null,
-      "poster_url": "",
-      "plot_en": null,
-      "plot_pt": "Adapta&#231;&#227;o de uma obra de Yoshio Toyoshima escrita a partir de notas de Ryuji Kumano (respons&#225;vel por uma institui&#231;&#227;o de delinqu&#234;ncia juvenil), a narrativa em vinhetas segue as tens&#245;es quotidianas de professores e alunos de uma escola-reformat&#243;rio de montanha, pr&#243;xima de uma linha de comboios sem esta&#231;&#227;o.",
-      "showtimes": [
-        {
-          "cinema_id": 17536,
-          "sessions": [
-            {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "19h00",
-                  "dubbed": false,
-                  "tech_format": null,
-                  "inferred_vo": true
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 416379,
-      "title": "Lazybones",
-      "original_title": "Lazybones",
-      "url": "/filme/lazybones-416379",
-      "genre": null,
-      "duration_min": 78,
-      "age_rating": "M/12",
-      "director": null,
-      "year": 1925,
-      "original_language": "English",
-      "original_languages": [
-        "English"
-      ],
-      "ratings": {
-        "imdb": "7.2",
-        "rt_critic": null,
-        "metacritic": null,
-        "imdb_id": "tt0016013"
-      },
-      "poster_url": "https://m.media-amazon.com/images/M/MV5BY2U5ZGVmOGEtZGVhOS00ZjYyLWI0NjYtZTg5MDdhMThmMjczXkEyXkFqcGdeQXVyNjA5MTAzODY@._V1_SX300.jpg",
-      "plot_en": "Steve Tuttle, the titular lazybones, takes on the responsibility of raising a fatherless girl, causing a scandal in his small town. Many years later, having returned from World War I, he discovers that he loves the grown-up girl.",
-      "plot_pt": "Primeiro filme de Borzage na Fox, &#34;Lazybones&#34; &#233; para Herv&#233; Dumont a mais conseguida obra do autor feita para este est&#250;dio at&#233; &#34;7Th&#160;Heaven&#34;.  Numa &#8220;traject&#243;rias pr&#243;xima de Tchekov, triste sem ser amarga&#8221; (Dumont, ainda), mas passando por muitos registos (mais c&#243;micos, mais dram&#225;ticos) segue-se uma hist&#243;ria dividida por v&#225;rias &#233;pocas temporais (um pouco como acontece em &#34;Secrets&#34;, e o argumento &#233;, mais uma vez, de Frances Marion), centrada numa personagem n&#227;o necessariamente muito am&#225;vel, o &#8220;pregui&#231;oso&#8221; que d&#225; t&#237;tulo ao filme.",
-      "showtimes": [
-        {
-          "cinema_id": 17536,
-          "sessions": [
-            {
-              "date": "2026-12-28",
-              "day_label": "Hoje",
-              "times": [
-                {
-                  "time": "21h30",
                   "dubbed": false,
                   "tech_format": null,
                   "inferred_vo": true
@@ -11162,7 +7811,7 @@
           "sessions": [
             {
               "date": "2026-12-29",
-              "day_label": "Amanhã",
+              "day_label": "Hoje",
               "times": [
                 {
                   "time": "19h00",
